@@ -707,6 +707,13 @@ body{font-family:var(--ns);font-weight:200;background:var(--sea);color:var(--w);
       <span class="tlbl">お知らせ</span>
       <div class="trule"></div>
       <div class="news-list">
+        <div class="news-item" id="news-closed-1231">
+          <div>
+            <span class="news-date">2026.12.27</span>
+            <span class="news-cat">臨時休業</span>
+          </div>
+          <p class="news-body">誠に勝手ながら、12月31日（木）は臨時休業とさせていただきます。</p>
+        </div>
         <div class="news-item">
           <div>
             <span class="news-date">2026.12.01</span>
@@ -746,7 +753,7 @@ body{font-family:var(--ns);font-weight:200;background:var(--sea);color:var(--w);
       <div class="cal-grid">
         <div id="cal-2026-12">
           <p style="font-family:var(--cg);font-size:11px;letter-spacing:.3em;color:var(--gold);margin-bottom:10px">DECEMBER — 師走</p>
-          <img src="https://epwds0626-oss.github.io/enya-otd/web/20261103-004602460-ios-1.webp" alt="12月営業カレンダー（師走）" style="width:100%;display:block;border:1px solid rgba(17,16,9,.1)">
+          <img src="https://epwds0626-oss.github.io/enya-otd/web/calendar-2026-12-r2.webp" alt="12月営業カレンダー（師走）31日は臨時休業" style="width:100%;display:block;border:1px solid rgba(17,16,9,.1)">
         </div>
         <div>
           <p style="font-family:var(--cg);font-size:11px;letter-spacing:.3em;color:var(--gold);margin-bottom:10px">JANUARY — 睦月</p>
@@ -765,6 +772,7 @@ body{font-family:var(--ns);font-weight:200;background:var(--sea);color:var(--w);
       /* 2027年1月1日0時（日本時間）に、師走を消して弥生を表示する */
       if (Date.now() >= Date.parse('2027-01-01T00:00:00+09:00')) {
         document.getElementById('cal-2026-12').style.display = 'none';
+        document.getElementById('news-closed-1231').style.display = 'none';
         document.getElementById('cal-2027-03').style.display = '';
         document.getElementById('cal-news-date').textContent = '2027.01.01';
         document.getElementById('cal-news-body').textContent = '1月・2月・3月の営業日程です。ご来店の際はご確認ください。';
